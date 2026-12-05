@@ -1,0 +1,32 @@
+/* Finance board design tokens. Copy these names into your app and style only through them.
+   One neutral grey scale, one green (money in, savings), one amber (tax), one red (problems).
+   Spending is grey on purpose: it is normal life, not an alarm. */
+:root {
+  color-scheme: light dark;
+  --background: light-dark(#ffffff, #0b0b0d);
+  --foreground: light-dark(#09090b, #ededef);
+  --muted: light-dark(#f6f6f7, #141417);
+  --muted-foreground: light-dark(#71717a, #9a9aa3);
+  --faint: light-dark(#a1a1aa, #6b6b74);
+  --border: light-dark(#ececee, #1f1f23);
+  --input: light-dark(#e4e4e7, #2a2a30);
+  --selected: light-dark(#f1f1f3, #18181c);
+  --primary: light-dark(#09090b, #ededef);
+  --primary-foreground: light-dark(#ffffff, #0b0b0d);
+  --destructive: light-dark(#dc2626, #f26d6d);
+  --ok: light-dark(#059669, #34d399);          /* money in, savings pot, done */
+  --warn: light-dark(#d97706, #fbbf24);        /* tax reserve, tax due, warnings */
+  --spend: light-dark(#8e8e97, #7b7b85);       /* spending */
+  --spend-business: light-dark(#52525b, #b4b4bc);
+  --spend-personal: light-dark(#b4b4bc, #5f5f69);
+  --suggest: light-dark(#2f86d0, #3d93dc);     /* counts and the weekly check's badge */
+  --radius: 14px;
+  --radius-sm: 10px;
+  --font: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+/* Type scale: 4 sizes. Big money figures use tabular numbers. */
+/*  hero figure 40px/600 · card figure 30px/600 · body 14px · small 12.5px */
