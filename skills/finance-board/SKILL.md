@@ -61,6 +61,8 @@ Tell the user what was built, where it runs, how the data gets in each day, what
 
 ## Files
 
+Only have this file, copied from a web page? The rest of the folder is public at https://github.com/garonjin/skills/tree/main/skills/finance-board: read it there, or install the whole skill with `npx skills add garonjin/skills --skill finance-board`.
+
 - `references/`: interview, ways in, data model, sorting, board maths, weekly check, look.
 - `reference/board.html` + `tokens.css` + `demo-data.js`: the working reference page (open it straight from disk; `demo-data.js` is `demo-data.json` wrapped as `window.DEMO = …` because a page opened as a file can't fetch JSON). `reference/shots/`: its pictures.
 - `scripts/make-demo-data.py`: Alex's demo year. `scripts/shoot.js`: screenshots for the compare loop (needs Playwright).
