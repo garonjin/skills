@@ -32,7 +32,7 @@ Answers are kept per topic, so the next visit starts prefilled.
 | `said` | the last Vision answer per topic |
 | `you` | the step-2 answers per topic |
 | `settings` | language, voice speed, last length |
-| `scenes` | list of {id, date, topic, title, moment, minutes, lines, step} |
+| `scenes` | list of {id, date, topic, title, moment, minutes, lines} |
 
 ## Phones
 

@@ -12,7 +12,7 @@ Talk in plain words, one question at a time, in the language they write in. They
 ## Ground rules (read before step 1)
 
 - **What they say is private.** Save it only in the page's own personal storage on their account. Never in a shared store, never sent anywhere else, never in a public link.
-- **A feel-good practice, not a promise.** Never say a scene makes a wish come true. Imagining a good future gives a small, short lift in mood and optimism; pure fantasy can lower drive. That's why every scene ends with one small step for today.
+- **A feel-good practice, not a promise.** Never say a scene makes a wish come true. Imagining a good future gives a small, short lift in mood and optimism. The scene is the whole thing: it ends when the listener opens their eyes, with no advice or task after it.
 - **Not therapy.** If anything they write sounds like a crisis or self-harm, stop the practice, answer with care, and suggest they talk to someone they trust or a local helpline.
 - **Made-up examples only.** Invent any example you show ("a small house near the sea"). Never reuse someone else's words.
 
@@ -38,7 +38,7 @@ Build one page as an artifact, phone first, light and calm. Layout and look in `
 
 ### Step 3 — Scene recipe
 
-The page writes each scene with the scene prompt in `references/scene-recipe.md`, passing the moment, its wish and feeling, what they said, their step-2 answers, the length and a random "lead" sense. In short: one breath, then straight into the moment for at least two thirds of the scene, present tense and "you", the senses, one line someone says or one thing they read, the feeling in the body, one long quiet to stay, "I'm so happy and grateful now that…", back to the room, and one small step for today. Ask for JSON lines with a pause after each.
+The page writes each scene with the scene prompt in `references/scene-recipe.md`, passing the moment, its wish and feeling, what they said, their step-2 answers, the length and a random "lead" sense. In short: one breath, then straight into the moment for at least two thirds of the scene, present tense and "you", the senses, one line someone says or one thing they read, the feeling in the body, one long quiet to stay, "I'm so happy and grateful now that…", and back to the room. Nothing after that. Ask for JSON lines with a pause after each.
 
 Lengths: 1 min ≈ 100 words (5–6 lines, quiet 8–10 s); 2 min ≈ 230 words (7–8 lines, quiet 12–15 s); 3 min ≈ 350 words (9–10 lines, quiet 15–20 s).
 
