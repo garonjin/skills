@@ -83,12 +83,3 @@ Hi <name>,
 ```
 
 Show it to the human first. Post it (ticket comment) or hand it over (email) only on their word.
-
-## The time log row
-
-```csv
-date,project,ticket,minutes,description
-2026-12-08,Northwind Bikes,1182,34,"Order export skipped bank transfers: cause found, filter fixed, re-ran exports"
-```
-
-Minutes run from the start of Step 2 to the end of the session. Leave out long waits for the human's go when you can tell them apart (the pre-work part and the build part can be two rows). The description is client-facing: what was done, in plain words.

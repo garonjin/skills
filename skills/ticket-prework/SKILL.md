@@ -1,6 +1,6 @@
 ---
 name: ticket-prework
-description: Wake up to tickets already researched. A scheduled Claude Code routine reads your inbox or tracker each morning, picks the requests worth working (questions, bugs, feature asks), and starts one session per ticket that loads the project's context, investigates read-only, leaves one recommendation with a plan, and waits for your go. After you approve and the work is done, it drafts the client comment with screenshots and logs the time for billing. Use when someone says "research my tickets before I wake up", "ticket pre-work", "triage my inbox with Claude", or /ticket-prework.
+description: Wake up to tickets already researched. A scheduled Claude Code routine reads your inbox or tracker each morning, picks the requests worth working (questions, bugs, feature asks), and starts one session per ticket that loads the project's context, investigates read-only, leaves one recommendation with a plan, and waits for your go. After you approve and the work is done, it drafts the client comment with screenshots. Use when someone says "research my tickets before I wake up", "ticket pre-work", "triage my inbox with Claude", or /ticket-prework.
 ---
 
 # Ticket pre-work
@@ -35,7 +35,7 @@ The triage run. Read what came in since the last run (the `Last run:` line at th
 
 ### Step 2 — Load context
 
-Now in the per-ticket session. Note the time: the clock for the time log starts now.
+Now in the per-ticket session.
 
 1. **Read the ticket in full**: the whole thread, attachments, linked records.
 2. **Read the project's context file** (`context/<project>.md`, template in `references/setup.md`): what the system is, where things live, who the people are, how they like to be answered, what not to touch.
@@ -97,15 +97,14 @@ When the approved work is done (the fix is live, the reply is ready):
 1. **Check it** in the real system the way the client will see it.
 2. **Take screenshots** of what changed: before and after where you can, with the changed part marked (a box or arrow). How: `references/formats.md` § Screenshots.
 3. **Draft the client comment**: what was asked, what changed, where to see it, anything they need to do, with the screenshots. Show it to the human; post or send it only when they say so for this message.
-4. **Log the time**: from the moment Step 2 started to now, minus long waits for the human if your log can tell. Write it where `prework-config.md` says (a time tracker via MCP, a field on the ticket, or a `time-log.csv` row: date, project, ticket, minutes, one-line description). The human checks it before it's billed.
-5. **Update the project's work log** with what was done and anything the next session should know, set the ticket's line in `prework-log.md` to `done`, and commit and push (to the branch your setup allows) so nothing is lost when the session ends.
+4. **Update the project's work log** with what was done and anything the next session should know, set the ticket's line in `prework-log.md` to `done`, and commit and push (to the branch your setup allows) so nothing is lost when the session ends.
 
 ## Files
 
 Only have this file, copied from a web page? The rest of the folder is public at https://github.com/garonjin/skills/tree/main/skills/ticket-prework: read it there, or install the whole skill with `npx skills add garonjin/skills --skill ticket-prework`.
 
 - `references/setup.md`: connect the inbox, the config and context files, the two routines and their prompts, starting one session per ticket.
-- `references/formats.md`: the ticket note, the pre-work log, the reply draft, the plan, screenshots, the client comment, the time log row.
+- `references/formats.md`: the ticket note, the pre-work log, the reply draft, the plan, screenshots, the client comment.
 - `scripts/fire.py`: starts one pre-work session for one ticket: cleans the title, keeps to the daily cap, writes the log row.
 
 Made by Jin, enjinn.tech. Code under MIT, text under CC BY 4.0 (see the repo's LICENSE files).

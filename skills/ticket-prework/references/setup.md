@@ -4,7 +4,7 @@ Do this in a normal Claude Code session with the human, in the repository that w
 
 ## 0. Make a private home for it
 
-The routines run on a GitHub repository. Create a **private** one (say `ticket-prework`): the context files, the log and the time log hold client names. Copy this skill into it at `skills/ticket-prework/` (or `.claude/skills/ticket-prework/`, and point the routine prompts there). Cloud runs push only to the branches the repo allows (by default `claude/…` branches). **Allow pushes to `main` for this repo** (in the routine's or environment's settings): the triage reads `prework-log.md` from `main` to know what it already picked, and a log left on a side branch means the same email is picked again tomorrow. This repo holds no client code, so that's safe.
+The routines run on a GitHub repository. Create a **private** one (say `ticket-prework`): the context files and the log hold client names. Copy this skill into it at `skills/ticket-prework/` (or `.claude/skills/ticket-prework/`, and point the routine prompts there). Cloud runs push only to the branches the repo allows (by default `claude/…` branches). **Allow pushes to `main` for this repo** (in the routine's or environment's settings): the triage reads `prework-log.md` from `main` to know what it already picked, and a log left on a side branch means the same email is picked again tomorrow. This repo holds no client code, so that's safe.
 
 ## 1. Connect the inbox or tracker
 
@@ -36,7 +36,6 @@ At the repo root. Template:
 - How to tell a ticket's project: <sender domain, label, board, field>
 - Daily cap: 5 sessions
 - Quiet senders (never pick): <newsletters, your own tools' receipts>
-- Time log goes to: <time tracker via MCP | ticket field "<name>" | time-log.csv (committed and pushed)>
 - After the go, writes are done by: <the human | their own computer | the routine's write connector for <system>>
 - Reply language: the sender's
 ```
@@ -106,4 +105,4 @@ Routines have hourly caps (at the time of writing about 30 API fires per routine
 
 ## 6. Hand over
 
-Tell the human: when the triage runs, where the ticket notes appear, how to open a session from the link, that nothing changes until they say go in that session, and where the time log lands. Suggest they read the first week's notes closely and tighten `prework-config.md` and the context files from what went wrong.
+Tell the human: when the triage runs, where the ticket notes appear, how to open a session from the link, and that nothing changes until they say go in that session. Suggest they read the first week's notes closely and tighten `prework-config.md` and the context files from what went wrong.
