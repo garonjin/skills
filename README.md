@@ -5,11 +5,13 @@ Free skills for your AI (Claude Code, Codex, Cursor or any agent that reads `SKI
 | Skill | What your AI builds | How-to |
 |---|---|---|
 | [finance-board](skills/finance-board/) | A private finance board: bank data in, every payment sorted, free to spend, tax set-aside, spending, income and a weekly check | enjinn.tech/howto |
+| [ticket-prework](skills/ticket-prework/) | Tickets researched before you wake up: a morning routine picks the requests, one session per ticket investigates read-only, recommends, plans and waits for your go, then drafts the client comment and logs the time | enjinn.tech/howto |
 
 ## Install
 
 ```bash
 npx skills add garonjin/skills --skill finance-board
+npx skills add garonjin/skills --skill ticket-prework
 ```
 
 Or copy the folder into your project's `.claude/skills/` (or your agent's skills folder), or paste `SKILL.md` into a chat and keep the folder next to it.
