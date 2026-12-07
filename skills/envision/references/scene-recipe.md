@@ -52,11 +52,11 @@ Rules:
 - Make it vivid with a few of these: a line someone says (in quotes), something written they read, the room around them.
 - Short sentences, plain words, no lists, no questions to answer, no stage directions (every word is read aloud). "…" for a soft breath.
 - Length: 1 min 5-6 lines, about 100 words, hold 8-10 s; 2 min 7-8 lines, about 230 words, hold 12-15 s; 3 min 9-10 lines, about 350 words, hold 15-20 s. After each line a pause of 1-2 s, 3 where the scene settles, the hold once at "stay", 0 after the last line.
-- step: one gentle, very small thing they could do today in the spirit of the wish, at most 15 words.
+- Nothing after "back to now": no advice, no tips, no tasks for today, nothing outside the scene.
 - title: 2-6 words.
 - If anything sounds like a crisis or self-harm, set crisis to true and leave the rest empty.
 
-Return JSON only: {"crisis": false, "title": "", "lines": [{"text": "", "pause": 2}], "step": ""}
+Return JSON only: {"crisis": false, "title": "", "lines": [{"text": "", "pause": 2}]}
 ```
 
 ## Example (made up, 1 min)
@@ -70,5 +70,5 @@ Return JSON only: {"crisis": false, "title": "", "lines": [{"text": "", "pause":
  {"text": "Stay here for a moment.", "pause": 9},
  {"text": "I'm so happy and grateful now that I do work I love, on my own terms.", "pause": 2},
  {"text": "Bring this warmth back into the room, and slowly open your eyes.", "pause": 0}
-], "step": "Sketch one idea for your studio's first project."}
+]}
 ```
